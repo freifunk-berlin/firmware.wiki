@@ -5,3 +5,21 @@ Ramips
 >         valid interface combinations:
 >                 * #{ managed, AP, mesh point } <= 8,
 >                   total <= 8, #channels <= 1
+
+
+
+NOTE:  This is how I understand it. Please correct me if I'm wrong
+
+```
+if (device AC-gen1)
+  if (driver is from candela)
+    adhoc is supported
+    mesh is not supported
+  else if (driver is the closed source version)
+    mesh is supported
+    adhoc is not supported
+  fi
+else if (device is AC-gen2 or N)
+  mesh and adhoc are both supported
+fi
+```
