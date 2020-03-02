@@ -23,3 +23,16 @@ else if (device is AC-gen2 or N)
   mesh and adhoc are both supported
 fi
 ```
+
+---
+
+Example:  Unifi-ac-mesh with -ct firmware:
+```
+	valid interface combinations:
+		 * #{ managed, P2P-client } <= 16, #{ P2P-GO } <= 3, #{ AP } <= 16, #{ IBSS } <= 1,
+```
+... with non-ct firmware
+```
+	valid interface combinations:
+		 * #{ AP, mesh point } <= 8, #{ managed } <= 1,
+```
