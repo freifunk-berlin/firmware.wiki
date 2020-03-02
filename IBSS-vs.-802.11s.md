@@ -1,10 +1,10 @@
 based on issue #670 (https://github.com/freifunk-berlin/firmware/issues/670)
 
-Ramips
-* GlInet MT300n: 
->         valid interface combinations:
->                 * #{ managed, AP, mesh point } <= 8,
->                   total <= 8, #channels <= 1
+| Arch | board | WiFi-chip | IBSS | 802.11s | "iw info" output |
+|---|---|---|---|---|---|
+| Ramips | GLInet MT300n  | ? | no | yes | #{ managed, AP, mesh point } <= 8, total <= 8, #channels <= 1 |
+|        |  Unifi-ac-mesh | ath10k | no | yes | #{ AP, mesh point } <= 8, #{ managed } <= 1,
+|        |  Unifi-ac-mesh | ath10k-ct |  yes | no | #{ managed, P2P-client } <= 16, #{ P2P-GO } <= 3, #{ AP } <= 16, #{ IBSS } <= 1
 
 
 
