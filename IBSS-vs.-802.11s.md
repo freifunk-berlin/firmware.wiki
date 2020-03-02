@@ -19,8 +19,12 @@ if (device AC-gen1)
     mesh is supported
     adhoc is not supported
   fi
-else if (device is AC-gen2 or N)
-  mesh and adhoc are both supported
+else if (device is AC-gen2)
+  if (driver is from candela)
+    mesh and adhoc are both supported
+  else if (driver is the closed source version)
+    mesh is supported
+    adhoc is not supported
 fi
 ```
 
