@@ -17,6 +17,11 @@ The build-process is triggered via a WebHook of the firmware-repository.
 * the community needs to provide the workers
 * maintenance of hardware and OS
 
+## Statistics
+
+* build-times (OpenWrt and fonal Firmwareimages): up to 3,5 hours (depending on worker and "V"-logging flag)
+* uploading (Firmwares, SDK, Images, *.ipkg): > 60 minutes (depending on worker)
+
 # TravisCI
 
 In May 2020 @SvenRoederer did some tests with alternative CI solutions and gave TravisCI a test. TravisCI is a hosted service that is free of charge for OpenSource projects.
