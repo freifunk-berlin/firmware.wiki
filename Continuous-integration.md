@@ -22,10 +22,11 @@ The build-process is triggered via a WebHook of the firmware-repository.
 In May 2020 @SvenRoederer did some tests with alternative CI solutions and gave TravisCI a test. TravisCI is a hosted service that is free of charge for OpenSource projects.
 At this time Travis offered worker-VMs with 2 CPUs and allowed up to 5 jobs in parallel.
 
+The Work that was done is preserved in https://github.com/freifunk-berlin/firmware/files/4685107/TravisCI.zip, which is linked to issue https://github.com/freifunk-berlin/firmware/issues/804, for the case of additional research.
+
 ## Advantages
 
-* configuration via *.travix.yml* in root-folder of project, which allows quick changes
-* 
+* configuration via *.travis.yml* in root-folder of project, which allows quick changes
 
 ## Disadvantages
 
