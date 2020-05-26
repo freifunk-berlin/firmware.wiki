@@ -57,3 +57,8 @@ The hardware is provided by Microsoft Azure, at the time of writing (May 2020) t
 
 ## Disadvantages
 
+## Statistics
+
+* building the required OpenWrt binaries (Imagebuilder, SDK and *.ipkg) takes less than 2h
+* uploading the binaries (as build-artifacts to GitHub) is done in 4 minutes
+* uploading the full build-logs takes less than 1 minute
