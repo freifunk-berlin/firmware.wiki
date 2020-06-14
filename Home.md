@@ -11,5 +11,5 @@ there are several branches around, Some of them are official, some of them are j
 * "daily/upstream-master" this is forked from the "next" branch and also gets the changes of the external sources added automatically. It's following the master branches of the external sources. This is the real "bleeding-edge" code.
 
 ## individual branches
-* branches containing "SAm0815" managed (not exclusively managed) by @SvenRoederer and contain a collation of open PRs and new ideas to be tested
+* branches containing "SAm0815" at the beginning of the name are managed (not exclusively managed) by @SvenRoederer and contain a collation of open PRs and new ideas to be tested. The most recent version of these branches you will find in the personal repository of @SvenRoederer.
 
