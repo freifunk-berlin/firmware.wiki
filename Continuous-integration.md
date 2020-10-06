@@ -72,4 +72,4 @@ The hardware is provided by Microsoft Azure, at the time of writing (May 2020) t
 
 # Implementation
 
-After some months of testing in the repo of @SvenRoederer the GitHubAction-approach was proven to be stable an PR #839 was opened to merge this to the official repo.
+After some months of testing in a repo-fork (https://github.com/SvenRoederer/freifunk-berlin-firmware) the GitHubAction-approach was proven to be stable an PR #839 was opened to merge this to the official repo.
