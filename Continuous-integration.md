@@ -49,7 +49,8 @@ Was just checked for short, but it was hard to find, if there is a "free for Ope
 
 ## Jenkins
 
-This is an other framework, like buildbot, but seems not to be hosted. For this reasoon it was not checked further at the time of writing.
+This is an other framework, like buildbot, but seems not to be hosted. For this reason it was not checked further at the time of writing.
+the same advantages and disadvantages like buildbot apply, maybe in a different flavor.
 
 ## GithubActions
 
