@@ -54,7 +54,7 @@ the same advantages and disadvantages like buildbot apply, maybe in a different 
 
 ## GithubActions
 
-In the end of 2019 GitHub opened its GithubActions and made it free for OpenSource projects (free for public repositories). Like TravisCI the workers are 2CPU VMs, but up to 20 parallel jobs are supported. GitHub also offers an integrated solution to upload build-artifacts (logs, binaries).
+In the end of 2019 GitHub opened its GithubActions and made it free for OpenSource projects (free for public repositories). Like TravisCI the workers are **2CPU VMs**, but **up to 20 parallel jobs** are supported. GitHub also offers an integrated solution to upload build-artifacts (logs, binaries).
 The hardware is provided by Microsoft Azure, at the time of writing (May 2020) these are [Dv2 and DSv2-series](https://help.github.com/en/actions/reference/virtual-environments-for-github-hosted-runners#cloud-hosts-for-github-hosted-runners) instances.
 
 ### Advantages
@@ -73,4 +73,4 @@ The hardware is provided by Microsoft Azure, at the time of writing (May 2020) t
 
 # Implementation
 
-After some months of testing in a repo-fork (https://github.com/SvenRoederer/freifunk-berlin-firmware) the GitHubAction-approach was proven to be stable an PR #839 was opened to merge this to the official repo.
+Since October 2020 the Repo uses the GithubAction "[build Firmware](https://github.com/freifunk-berlin/firmware/blob/master/.github/workflows/build-firmware.yml)" for [PRs and merges](https://github.com/freifunk-berlin/firmware/actions).
