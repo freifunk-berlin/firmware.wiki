@@ -1,5 +1,7 @@
 Continuous integration was setup for the firmware in the middle on 2014. For this deployment the Buildbot-Framework was choosen.
 
+Since October 2020 the Repo uses the GithubAction "[build Firmware](https://github.com/freifunk-berlin/firmware/blob/master/.github/workflows/build-firmware.yml)" for [PRs and merges](https://github.com/freifunk-berlin/firmware/actions).
+
 # Review of Solutions and Frameworks
 
 ## Buildbot
@@ -70,7 +72,3 @@ The hardware is provided by Microsoft Azure, at the time of writing (May 2020) t
 * building the required OpenWrt binaries (Imagebuilder, SDK and *.ipkg) takes less than 2h
 * uploading the binaries (as build-artifacts to GitHub) is done in 4 minutes
 * uploading the full build-logs takes less than 1 minute
-
-# Implementation
-
-Since October 2020 the Repo uses the GithubAction "[build Firmware](https://github.com/freifunk-berlin/firmware/blob/master/.github/workflows/build-firmware.yml)" for [PRs and merges](https://github.com/freifunk-berlin/firmware/actions).
